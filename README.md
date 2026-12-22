@@ -1,11 +1,6 @@
 ## 👋 Hiii, Hugo here, nice to meet ya~ 
 
-[![HighwayEnv Maintainer](https://img.shields.io/badge/Highway-Env-%3F?style=for-the-badge&labelColor=black&color=white&cacheSeconds=43200&uuid=b7afad8fbcd543978162ba404ac28adc)](https://highway-env.farama.org/main/)
-[![GitHub Repo stars](https://img.shields.io/github/stars/Farama-Foundation/HighwayEnv?style=for-the-badge&labelColor=black&color=white&cacheSeconds=43200&uuid=b7afad8fbcd543978162ba404ac28adc)](https://github.com/Farama-Foundation/HighwayEnv)
-[![Pepy Total Downloads](https://img.shields.io/pepy/dt/highway-env?style=for-the-badge&label=downs&labelColor=black&color=white&cacheSeconds=43200&uuid=b7afad8fbcd543978162ba404ac28adc)](https://pypistats.org/packages/highway-env)
-
 **Personal Website:** https://hugohuang.com/
-> **openJiuwen - Huawei's LLM Agent Development Platform/SDK:** [Website](https://www.openjiuwen.com) & [Source](https://gitcode.com/openJiuwen)
 
 I am currently a PhD candidate at the University of Edinburgh doing Embodied AI stuffs, and also the head of developers at [Farama Foundation](https://farama.org).
 
