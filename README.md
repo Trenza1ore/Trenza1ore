@@ -23,7 +23,7 @@ I wrote the *self-referential extras* part of [Python Packaging Guide](https://p
 <!-- #### [![Career Emulator](https://img.shields.io/badge/Career%20Emulator-Maintainer-cyan?style=flat&uuid=b7afad8fbcd543978162ba404ac28adc)](https://career-emulator.readthedocs.io)
 - Career simulation game for humans (CLI) & agents (MCP) alike.
 - Part of [BDCI Contest 2026](https://www.xir.cn/competition/races/BDCI2026) hosted by [China Computer Federation](https://www.ccf.org.cn). -->
-
+<!--
 ---
 
 <details>
@@ -75,7 +75,7 @@ I wrote the *self-referential extras* part of [Python Packaging Guide](https://p
 - A feature-rich synthesizer app for cross-synthesis, granular convolution, spectrogram editing, ADSR enveloping, etc.
 
 </details>
-
+-->
 | | |
 |---|---|
 |[![gitanimals](https://render.gitanimals.org/farms/trenza1ore?uuid=b7afad8fbcd543978162ba404ac28adc)](https://github.com/devxb/gitanimals)|![lang-stat](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Trenza1ore&size_weight=1.0&count_weight=0.0&langs_count=20&hide_progress=true&uuid=b7afad8fbcd543978162ba404ac28adc)|
