@@ -10,7 +10,7 @@ I really like games, especially **Doom** & Monster Hunter. I am the current main
 
 I wrote the *self-referential extras* part of [Python Packaging Guide](https://packaging.python.org) and marked its official support in pip, ur welcome :-)
 
-### 🔧 Personal Projects I Maintain
+### 🔧 Personal Projects for Fun
 
 #### [![GitCode API](https://img.shields.io/badge/GitCode%20API-Maintainer-cyan?style=flat&uuid=b7afad8fbcd543978162ba404ac28adc)](https://github.com/Trenza1ore/GitCode-API) [![Pepy Total Downloads](https://img.shields.io/pepy/dt/gitcode-api?style=social&uuid=b7afad8fbcd543978162ba404ac28adc)](https://pepy.tech/projects/gitcode-api)
 - Community-maintained Python SDK / CLI tool / MCP server for [GitCode](https://gitcode.com), the Chinese Git platform, built with user-centric API design.
